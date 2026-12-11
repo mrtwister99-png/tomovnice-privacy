@@ -1,10 +1,10 @@
-# Zásady ochrany soukromí – fAZT!
+# Zásady ochrany soukromí – Tomovnice
 
 *Poslední úprava: 11. 12. 2026.*
 
 ## Stručně
 
-fAZT! **nemá přístup k internetu**. Nesbírá žádná data o tobě, nemá reklamy, analytiku ani telemetrii. Všechno, co si klávesnice pamatuje, zůstává v tvém telefonu.
+Tomovnice **nemá přístup k internetu**. Nesbírá žádná data o tobě, nemá reklamy, analytiku ani telemetrii. Všechno, co si klávesnice pamatuje, zůstává v tvém telefonu.
 
 **Jediné místo, kde se může uplatnit internet, je diktování přes službu telefonu (Google), a jen když si ho sám zapneš.** Diktování je ve výchozím stavu vypnuté.
 Odchází při něm **pouze zvuk** z mikrofonu, a to do služby rozpoznávání řeči v telefonu, která ho
@@ -44,11 +44,11 @@ Diktování je **ve výchozím stavu vypnuté**. V nastavení Hlas si vybereš, 
 **Offline model.** Zvuk přepisuje model Whisper přímo v aplikaci a telefon neopouští; žádná jiná služba se nezkouší. Model aplikace nestahuje:
 stáhneš si ho sám prohlížečem a vybereš soubor, aplikace si ho zkopíruje do svého úložiště. Smazat ho jde tamtéž.
 
-**Služba telefonu (Google).** Zvuk nepřepisuje fAZT!, ale služba rozpoznávání řeči v telefonu. Aplikace je zkouší v tomto pořadí: rozpoznávání přímo
+**Služba telefonu (Google).** Zvuk nepřepisuje Tomovnice, ale služba rozpoznávání řeči v telefonu. Aplikace je zkouší v tomto pořadí: rozpoznávání přímo
 v zařízení, služba aplikace Google, výchozí služba systému; příště začne tou, která naposledy fungovala. **Tyto služby mohou zvuk posílat na své
 servery** a řídí se vlastními zásadami ochrany soukromí.
 
-fAZT! sám přístup k internetu nemá a zvuk neukládá. Mikrofon se zapíná jen při diktování; oprávnění k němu jde kdykoli odebrat v systému.
+Tomovnice sama přístup k internetu nemá a zvuk neukládá. Mikrofon se zapíná jen při diktování; oprávnění k němu jde kdykoli odebrat v systému.
 
 ## Zálohy
 
@@ -78,7 +78,7 @@ Vydavatel a autor: **Tomáš Pavlíček**, e-mail: **loyo.gruup@gmail.com**.
 
 ## English summary
 
-fAZT! is a keyboard **without internet access**. It collects no data, has no ads, analytics or telemetry, and everything it remembers stays on your phone.
+Tomovnice is a keyboard **without internet access**. It collects no data, has no ads, analytics or telemetry, and everything it remembers stays on your phone.
 The only exception is dictation through the phone's speech service (Google): it is off by default, you turn it on yourself, and then only the audio goes to that service.
 The microphone permission is used only for dictation you start. Backup files are created only when you ask; without a password their content is readable.
 Contact: Tomáš Pavlíček, loyo.gruup@gmail.com.
