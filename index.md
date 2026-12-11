@@ -1,0 +1,84 @@
+# Zásady ochrany soukromí – fAZT!
+
+*Poslední úprava: 11. 12. 2026.*
+
+## Stručně
+
+fAZT! **nemá přístup k internetu**. Nesbírá žádná data o tobě, nemá reklamy, analytiku ani telemetrii. Všechno, co si klávesnice pamatuje, zůstává v tvém telefonu.
+
+**Jediné místo, kde se může uplatnit internet, je diktování přes službu telefonu (Google), a jen když si ho sám zapneš.** Diktování je ve výchozím stavu vypnuté.
+Odchází při něm **pouze zvuk** z mikrofonu, a to do služby rozpoznávání řeči v telefonu, která ho
+může poslat na své servery (podrobně v části [Diktování](#diktování)). Napsaný text, slovník, opravy, makra, schránka, záznam tahů ani nastavení se nikam
+neposílají. Soubor zálohy nebo kód stylu opustí telefon jen tehdy, když ho sám někam uložíš nebo pošleš.
+
+## Co aplikace ukládá (a kde)
+
+Vše v privátním úložišti aplikace, ke kterému nemají přístup jiné aplikace:
+
+| Data | K čemu slouží |
+|---|---|
+| Nastavení a uložené styly | vzhled a chování klávesnice (`settings.json`) |
+| Osobní slovník, bigramy, trigramy | návrhy a psaní tahem se přizpůsobují slovům, která používáš |
+| Opravy (co sis zvolil místo návrhu) | chybné slovo se příště nabídne níž |
+| Makra, zkratky, hlasové povely | tvoje vlastní textové bloky a povely |
+| Přizpůsobení tahů | průměrný posun středů kláves podle tvých tahů |
+| Historie schránky | zkopírované texty (100 položek, ve výchozím stavu se po 60 minutách mažou; hesla a kódy se neukládají) |
+| Nedávná emoji | seznam naposledy použitých |
+| Záznam tahů | **jen když ho sám zapneš** (výchozí je vypnuto): dráhy tahů a potvrzená slova, nejvýše 1000 posledních, pro ladění přesnosti |
+
+V polích pro hesla a v polích, která si říkají o „no personalized learning“, se nic neučí, nezaznamenává ani nezapisuje do slovníku a psaní tahem je vypnuté. Ani tlačítko **+** (přidat slovo) tam z textu nic nevezme.
+Mezi opravy se neukládá text vložených maker.
+Počítadlo slov napsaných tahem je jen číslo, žádná slova neobsahuje.
+Natahovací mazání si po dobu gesta drží obsah pole v paměti, aby ho uměl vrátit; nikam ho neukládá. Kalkulačka v liště čte jen krátký úsek před kurzorem.
+
+## Oprávnění
+
+- **Vibrace** (`VIBRATE`): odezva při stisku kláves.
+- **Mikrofon** (`RECORD_AUDIO`): pouze pro diktování, které spustíš sám (podržením Enteru nebo tlačítkem s mikrofonem v liště). Bez udělení oprávnění klávesnice funguje, jen bez diktování.
+- **Internet aplikace nemá** (oprávnění `INTERNET` v ní není).
+
+## Diktování
+
+Diktování je **ve výchozím stavu vypnuté**. V nastavení Hlas si vybereš, čím diktovat.
+
+**Offline model.** Zvuk přepisuje model Whisper přímo v aplikaci a telefon neopouští; žádná jiná služba se nezkouší. Model aplikace nestahuje:
+stáhneš si ho sám prohlížečem a vybereš soubor, aplikace si ho zkopíruje do svého úložiště. Smazat ho jde tamtéž.
+
+**Služba telefonu (Google).** Zvuk nepřepisuje fAZT!, ale služba rozpoznávání řeči v telefonu. Aplikace je zkouší v tomto pořadí: rozpoznávání přímo
+v zařízení, služba aplikace Google, výchozí služba systému; příště začne tou, která naposledy fungovala. **Tyto služby mohou zvuk posílat na své
+servery** a řídí se vlastními zásadami ochrany soukromí.
+
+fAZT! sám přístup k internetu nemá a zvuk neukládá. Mikrofon se zapíná jen při diktování; oprávnění k němu jde kdykoli odebrat v systému.
+
+## Zálohy
+
+- Systémová záloha Androidu a přenos dat do jiného zařízení jsou pro aplikaci **vypnuté**.
+- Vlastní záloha do souboru vzniká **jen na tvoje vyžádání** a ukládá se tam, kam ji uložíš; sám vybíráš, co v ní je. **S heslem** zůstávají čitelné jen nastavení a vzhled; slovník s opravami, tahy, připnuté položky schránky, hlasové povely a makra jsou zašifrované a otevře je tvoje heslo (nikde se neukládá), nebo 12 záložních slov. **Bez hesla** je celý soubor čitelný pro každého, kdo ho získá; aplikace na to před uložením upozorní. Nepřipnutá historie schránky v záloze není. 12 slov zůstává v telefonu zašifrovaných klíčem z Android Keystore. Před obnovou si aplikace uloží do svého soukromého úložiště snímek současného stavu, aby šel hned po nahrání vrátit; po potvrzení se snímek smaže.
+
+## Zabezpečení
+
+Data jsou v sandboxu aplikace a chrání je šifrování úložiště telefonu. **Osobní slovník aplikace sama dodatečně nešifruje.**
+Odinstalování aplikace smaže všechna její data. Kdykoli lze také smazat jednotlivé části v nastavení (osobní slovník, schránka, záznam tahů, přizpůsobení tahů).
+
+## Sdílení s třetími stranami
+
+Žádné. Aplikace neobsahuje reklamní ani analytické knihovny a data nikomu nepředává.
+
+## Děti
+
+Aplikace nesbírá žádné osobní údaje, takže se nijak neliší pro děti a dospělé.
+
+## Změny zásad
+
+Změny se zapíšou na tuto stránku a do data poslední úpravy nahoře.
+
+## Kontakt
+
+Vydavatel a autor: **Tomáš Pavlíček**, e-mail: **loyo.gruup@gmail.com**.
+
+## English summary
+
+fAZT! is a keyboard **without internet access**. It collects no data, has no ads, analytics or telemetry, and everything it remembers stays on your phone.
+The only exception is dictation through the phone's speech service (Google): it is off by default, you turn it on yourself, and then only the audio goes to that service.
+The microphone permission is used only for dictation you start. Backup files are created only when you ask; without a password their content is readable.
+Contact: Tomáš Pavlíček, loyo.gruup@gmail.com.
